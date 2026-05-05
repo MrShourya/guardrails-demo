@@ -1,0 +1,57 @@
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ----------------------
+# Virtual Environment
+# ----------------------
+venv/
+.env/
+.venv/
+env/
+
+# ----------------------
+# Environment Variables (VERY IMPORTANT)
+# ----------------------
+.env
+.env.*
+
+# ----------------------
+# Logs & Runtime Files
+# ----------------------
+*.log
+*.out
+*.err
+
+# ----------------------
+# OS Files
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# IDE / Editor
+# ----------------------
+.vscode/
+.idea/
+*.iml
+
+# ----------------------
+# Build / Packaging
+# ----------------------
+build/
+dist/
+*.egg-info/
+
+# ----------------------
+# Jupyter / Temp
+# ----------------------
+.ipynb_checkpoints/
+
+# ----------------------
+# Langfuse / Local artifacts (optional)
+# ----------------------
+langfuse-data/
